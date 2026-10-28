@@ -5,9 +5,9 @@
 import 'package:colorist_ui/src/models/color_data.dart';
 import 'package:colorist_ui/src/providers/color_state_notifier.dart';
 import 'package:colorist_ui/src/ui/widgets/color/color_history.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   group('ColorHistory', () {

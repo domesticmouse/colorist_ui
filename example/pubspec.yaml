@@ -13,6 +13,7 @@ dependencies:
   flutter:
     sdk: flutter
   flutter_riverpod: ^3.3.2
+  material_ui: any
   riverpod_annotation: ^4.0.3
 
 dev_dependencies:

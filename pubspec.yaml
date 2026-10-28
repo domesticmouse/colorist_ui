@@ -1,6 +1,6 @@
 name: colorist_ui
 description: "A Flutter library of UI components for an LLM codelab."
-version: 0.8.4
+version: 0.9.0
 repository: https://github.com/domesticmouse/colorist_ui
 
 environment:
@@ -16,6 +16,7 @@ dependencies:
   freezed_annotation: ^3.1.0
   json_annotation: ^4.9.0
   logging: ^1.3.0
+  material_ui: ^1.8.0
   riverpod_annotation: ^4.0.0
   uuid: ^4.5.3
 

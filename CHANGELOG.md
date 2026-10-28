@@ -1,5 +1,9 @@
 # Colorist UI Changelog
 
+## 0.9.0
+
+* Migrating to `material_ui`
+
 ## 0.8.4
 
 * Looking for a combination of versions that works

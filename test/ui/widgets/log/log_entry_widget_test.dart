@@ -4,8 +4,8 @@
 
 import 'package:colorist_ui/src/models/log_entry.dart';
 import 'package:colorist_ui/src/ui/widgets/log/log_entry_widget.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   group('LogEntryWidget', () {
